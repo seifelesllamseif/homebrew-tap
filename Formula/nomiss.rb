@@ -1,28 +1,28 @@
 class Nomiss < Formula
   desc "Engineering lifecycle map in markdown, kept current by your AI agents"
   homepage "https://github.com/seifelesllamseif/nomiss"
-  version "0.2.3"
+  version "0.2.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.3/nomiss-aarch64-apple-darwin.tar.gz"
-      sha256 "676be657b8f48e02cbea05382f9b2aed4be31fb1cd9fbc1d8552c045eecced68"
+      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.4/nomiss-aarch64-apple-darwin.tar.gz"
+      sha256 "801c572c28a2eea56a01eb906bef9cb288a1df299e5d14ef1177b61365f7d4fb"
     end
     on_intel do
-      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.3/nomiss-x86_64-apple-darwin.tar.gz"
-      sha256 "07357433aac3bf6bcb1b8067691c0d1214186c9e2e19cceb0f23c4c1bd7a72f1"
+      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.4/nomiss-x86_64-apple-darwin.tar.gz"
+      sha256 "f958a3af1f11afdb2533abc4991558756cc4d55c8c3aad47596a9731499ad885"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.3/nomiss-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "853a2859991fa04a6e38e1808814f0607a42473b8351e652e2aa8ad95916a09c"
+      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.4/nomiss-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1905b88a6e94366bae1890adf255da41662773bae4ae5303551f55f8d16aa994"
     end
     on_intel do
-      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.3/nomiss-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7951b63c95a348cd8ed46a4b7db10def7386e554df785a260327233a6cf3db22"
+      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.4/nomiss-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0b22624bc897e23650bc5f35abc0083164ebfec56080d25dce6b77e6009de7e7"
     end
   end
 
