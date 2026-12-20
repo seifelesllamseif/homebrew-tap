@@ -1,35 +1,28 @@
 class Nomiss < Formula
   desc "Engineering lifecycle map in markdown, kept current by your AI agents"
   homepage "https://github.com/seifelesllamseif/nomiss"
-  version "0.2.7"
+  version "0.2.8"
   license "MIT"
-
-  bottle do
-    root_url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.7"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "0a6d1656d4dd4405c3d2db671bdef630f60f1d02cd702d5aa9d1512c661b96e7"
-    sha256 cellar: :any_skip_relocation, sequoia:       "b869bd6554de0b4664c6db06d307e8e3af7d04a9d32ccfc87230edcf7f51b073"
-  end
 
   on_macos do
     on_arm do
-      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.7/nomiss-aarch64-apple-darwin.tar.gz"
-      sha256 "4994b8b5a78db7cf9be9a3af1e2270441014833e9ca67f4d24b048e34c81b065"
+      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.8/nomiss-aarch64-apple-darwin.tar.gz"
+      sha256 "f4bef22c5556a9ad3205b04746f174825028cb265e01d9d49d25572cc8ba0b47"
     end
     on_intel do
-      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.7/nomiss-x86_64-apple-darwin.tar.gz"
-      sha256 "bc315c2a35d5a30bbc0c46a6530ed046774ee7de0e3dbc072bab93400c43a0ea"
+      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.8/nomiss-x86_64-apple-darwin.tar.gz"
+      sha256 "50a7d9c0a0a474eae8d8ee2cd26d8de4528ba8d290d7d2de1c8ffa7786c611f2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.7/nomiss-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c4e2c7a505b911acc36c53c112e1d172a77d7e1b51e64b5b5ad9ffed04f7cf00"
+      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.8/nomiss-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "100b2dd21a65b6b55db0fb6ea5433d87bfc5905197bfd30c434e712d55a7319b"
     end
     on_intel do
-      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.7/nomiss-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "cbfb88bef396f580cf2d6a8b60f034df2035bfcb4ce480523c56d533f9687bea"
+      url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.8/nomiss-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d7f1f390e6bd7250d3c946b2380e492f923e4f18b3fc1b0019c53397041a5aa6"
     end
   end
 
