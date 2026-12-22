@@ -4,6 +4,13 @@ class Nomiss < Formula
   version "0.2.24"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.24"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "fd44b547b7df3c83a45db97b69d04ed82465c462d722b356d6e99e57c09e5f08"
+    sha256 cellar: :any_skip_relocation, sequoia:       "e26c1117ec1e1b663e76ca0afe199eeffb2ea5d932d29b17e3c48bea7453240d"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/seifelesllamseif/nomiss/releases/download/v0.2.24/nomiss-aarch64-apple-darwin.tar.gz"
