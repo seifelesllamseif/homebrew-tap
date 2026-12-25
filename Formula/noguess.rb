@@ -1,36 +1,36 @@
 class Noguess < Formula
   desc "Think an idea through, version by version, where no guess passes for a fact"
   homepage "https://github.com/seifelesllamseif/noguess"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "8bc8de021aefbec1b3c454c5056043e340b881245b1e344ceab11a31cdb5e3b7"
-    sha256 cellar: :any_skip_relocation, sonoma:       "26e52398e00cfbc9e830885cf433da01a519b2cd40db832f9f187cfa7c41c464"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "374d5cd11169411d57767b672abc89708705fa2dd0538cb5fa4e62da6cd4e0aa"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "cf2cd826c24067d6441f0c309a0e1f539df2298d1b4d1e6275af952cf59e9c86"
+    root_url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "2508d8b7c92aeb0f57678c741d404ae781827159f4a5b348f6b5c69a024349d7"
+    sha256 cellar: :any_skip_relocation, sonoma:       "fc9464be8214a2570c79414a4a83b35a599e64c09254c3cc533ac1ecece17f10"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "cba9c07983139747ea884a0b63548214f9aa868f9e36b2a256e3ce8385528a56"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "7bfa23838becc1f87fb47f20335e8ff58835a7113a62f2df9cd9f5b7be5093f0"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.0/noguess-aarch64-apple-darwin.tar.gz"
-      sha256 "6970910d0638efd688a9aea6f74b11a2d3a11b1308614231ea9f535bf25736a8"
+      url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.1/noguess-aarch64-apple-darwin.tar.gz"
+      sha256 "220cc83363a29096e3205d0498817961bb8f85c29c1981c91b3b6990ddf328ac"
     end
     on_intel do
-      url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.0/noguess-x86_64-apple-darwin.tar.gz"
-      sha256 "d05a39d181bf4544a2794fe1a2477454652e90f18534f2d330c2b4b86efabdea"
+      url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.1/noguess-x86_64-apple-darwin.tar.gz"
+      sha256 "98b4c038a000b020cf6b2ae979c038ea2300e4607aed8aedee689cc27472e2a0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.0/noguess-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "51bf6e4a1746c47aa0f0620a2cf0f0892b1908597ad56428cf1983680cbec956"
+      url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.1/noguess-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "7c92f2e9d344dcc3f7962d5b184ce4aa2d07838ccd7facfd7ced22e785fb4c1e"
     end
     on_intel do
-      url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.0/noguess-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7774c61e39e707031e6c644dcca4e748d039d896d23ceb1633b8939a34a841a3"
+      url "https://github.com/seifelesllamseif/noguess/releases/download/v0.1.1/noguess-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a1eb3ed24694eb16196ce655eac2d7722ea1db0b3d6345ee620a99f0f8cd0248"
     end
   end
 
